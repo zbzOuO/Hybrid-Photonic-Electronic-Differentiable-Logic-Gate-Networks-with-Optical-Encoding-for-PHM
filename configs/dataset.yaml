@@ -1,0 +1,4 @@
+dataset:
+  path: "./data/phm_data.csv"
+  window_size: 128
+  stride: 64
